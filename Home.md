@@ -12,7 +12,8 @@ Boost your JavaScript dev-snippets arsenal with ***img.js*** - the **placeholder
 ### How it works
 
 Instead of requesting external websites for images,  
-img.js will search your document for HTML `img` elements by either **src** `src="img.js/...` or **data** `data-imgsrc` attributes,  
-**HTML5** `canvas` will than serve your to elements (by inserting into the `src` attribute) the generated **`base64` encoded image string**!
+img.js will search your document for HTML `img` elements by either **src** `src="img.js/...` or **data** `data-imgsrc` attributes
+ 
+**HTML5** `canvas` will than serve your to elements (by inserting into the image's `src`) the generated **base64 encoded image string**!
 
 ♥
